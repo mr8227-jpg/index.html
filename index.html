@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON DRONE: The Last Signal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="movie">
+
+    <div id="world">
+        <div class="sky"></div>
+        <div class="stars"></div>
+        <div class="moon"></div>
+
+        <div class="city" id="city"></div>
+        <div class="ground"></div>
+        <div class="rain" id="rain"></div>
+
+        <div id="holo">
+            <div class="head"></div>
+            <div class="person"></div>
+            <div class="tag">DR. MIRA // MEMORY ECHO</div>
+        </div>
+
+        <div id="drone" class="pulse">
+            <div class="rotor l"></div>
+            <div class="rotor r"></div>
+            <div class="arm left"></div>
+            <div class="arm right"></div>
+            <div class="body"></div>
+            <div class="eye"></div>
+            <div class="thruster"></div>
+        </div>
+    </div>
+
+    <div id="sceneTint"></div>
+    <div id="caption"></div>
+    <div id="flash"></div>
+
+    <div id="progress">
+        <div id="bar"></div>
+    </div>
+
+    <div id="controls">
+        <div id="chapter">PROLOGUE // CITY-09</div>
+        <div>
+            <button id="soundBtn">♫ SOUND ON</button>
+            <button id="skipBtn">SKIP SCENE »</button>
+        </div>
+    </div>
+
+    <div id="dialogue">
+        <div id="speaker">NARRATOR</div>
+        <div id="line">The city is waiting...</div>
+        <div id="hint">CLICK OR PRESS SPACE TO CONTINUE</div>
+    </div>
+
+    <div id="choices">
+        <h2 id="choiceTitle">A choice must be made</h2>
+        <p id="choicePrompt">What will you do?</p>
+        <div class="choiceButtons" id="choiceButtons"></div>
+    </div>
+
+    <div id="titleScreen">
+        <div class="subtitle">AN INTERACTIVE SCI-FI FILM</div>
+
+        <h1>
+            NEON DRONE:<br>
+            <span>THE LAST SIGNAL</span>
+        </h1>
+
+        <p>
+            In a city where every light is controlled,
+            one small machine discovers a signal
+            that could change everything.
+        </p>
+
+        <button class="bigBtn" id="startBtn">
+            ▶ BEGIN THE STORY
+        </button>
+
+        <div class="credits">
+            A STORY ABOUT COURAGE • CHOICE • CONNECTION
+        </div>
+    </div>
+
+    <div id="endScreen">
+        <div class="subtitle">TRANSMISSION COMPLETE</div>
+
+        <h2 id="endTitle">THE CITY REMEMBERS</h2>
+
+        <p id="endText"></p>
+
+        <button class="bigBtn" id="restartBtn">
+            ↻ RESTART MOVIE
+        </button>
+
+        <div class="credits">
+            NEON DRONE: THE LAST SIGNAL<br>
+            CREATED BY: YOUR NAME<br>
+            AN ORIGINAL INTERACTIVE MOVIE
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
